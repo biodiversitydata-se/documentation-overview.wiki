@@ -31,6 +31,7 @@ Both live-gateways are used in the DNS so there will be downtime while rebooting
 - [on swarm manager]: `docker node update --availability active live-solrcloud-1`
   - Solr and Zookeeper will start automatically
   - Other services will not move back automatically
+- You may need to rebalance the collection leaders with this command: `curl -X POST "http://live-solrcloud-1:8973/solr/admin/collections?action=REBALANCELEADERS&collection=biocache"` 
 
 ## live-nfsserver-1
 [todo]
