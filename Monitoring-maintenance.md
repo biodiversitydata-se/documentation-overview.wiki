@@ -4,7 +4,7 @@ Bump versions if necessary:
 - Grafana Dashboards
 - Blackbox
 - Loki
-- Loki docker plugin. Since it requires restarting the docker service on all swarm nodes it is best done while [running system updates](../Running-system-updates-(apt)).
+- Loki docker plugin. Since it requires restarting the docker service on all swarm nodes it is best done while [running system updates](Running-system-updates-(apt)).
   ```
   # Verify version:
   docker plugin inspect loki
