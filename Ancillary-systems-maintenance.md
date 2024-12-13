@@ -1,0 +1,23 @@
+Bump versions if necessary:
+- Monitoring
+  - [Prometheus](https://prometheus.io/download/)
+  - [Grafana](https://grafana.com/grafana/download)
+  - [Grafana Dashboards](https://grafana.com/grafana/dashboards/)
+  - [Blackbox](https://prometheus.io/download/)
+  - [Loki](https://grafana.com/docs/loki/latest/release-notes/), https://github.com/grafana/loki/releases
+  - Loki docker plugin. Since it requires restarting the docker service on all swarm nodes it is best done while [running system updates](Running-system-updates-(apt)).
+    ```
+    # Verify version:
+    docker plugin inspect loki
+    ```
+    ```
+    # Upgrade:
+    docker plugin disable loki --force
+    docker plugin upgrade loki grafana/loki-docker-driver:3.2.1 --grant-all-permissions
+    docker plugin enable loki
+    systemctl restart docker
+    ```
+  - [node_exporter](https://prometheus.io/download/)
+  - [CAdvisor](https://github.com/google/cadvisor/releases)
+- [Matomo and MariaDB](https://github.com/biodiversitydata-se/sbdi-install/blob/main/ansible/roles/matomo/README.md#updating)
+- [Mailserver](https://github.com/docker-mailserver/docker-mailserver)
