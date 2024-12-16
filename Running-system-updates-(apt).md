@@ -40,7 +40,16 @@ It's recommended to update the swarm leader last so that the leader only have to
 [todo]
 
 ## live-mail-1
-[todo]
+Mailserver will be down while rebooting.
+- `sudo apt update`
+- `sudo apt upgrade`
+- `sudo apt autoremove`
+- `sudo reboot`
 
 ## live-monitor-1
-[todo]
+Monitoring stack will be down while rebooting.
+- `sudo apt update`
+- `sudo apt upgrade`
+- `sudo apt autoremove`
+- `sudo reboot`
+
