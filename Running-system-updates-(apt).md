@@ -37,7 +37,21 @@ It's recommended to update the swarm leader last so that the leader only have to
 - You may need to rebalance the collection leaders with this command: `curl -X POST "http://live-solrcloud-1:8973/solr/admin/collections?action=REBALANCELEADERS&collection=biocache"` 
 
 ## live-nfsserver-1
-[todo]
+All swarm services that use the NFS on live-nfsserver-1 should be stopped when the server is rebooted. There are scripts in _/data/apps/maintenance_ on the swarm managers for stopping and starting these services.
+- `sudo apt update`
+- `sudo apt upgrade`
+- `sudo apt autoremove`
+- [on swarm manager]:
+    1. `./stop-services.sh`
+    1. `./stop-dbs.sh`
+- `sudo reboot`
+- [on swarm manager]:
+    1. `./start-dbs.sh`
+    1. `./start-services-1.sh`
+    1. `./start-services-2.sh`
+    1. `./start-services-3.sh`
+    1. `./start-services-4.sh`
+    1. `./start-services-5.sh`
 
 ## live-mail-1
 Mailserver will be down while rebooting.
@@ -47,7 +61,7 @@ Mailserver will be down while rebooting.
 - `sudo reboot`
 
 ## live-monitor-1
-Monitoring stack will be down while rebooting.
+Monitoring and analytics stacks will be down while rebooting.
 - `sudo apt update`
 - `sudo apt upgrade`
 - `sudo apt autoremove`
