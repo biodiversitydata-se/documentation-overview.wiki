@@ -39,11 +39,11 @@ It's recommended to update the swarm leader last so that the leader only have to
 ## live-nfsserver-1
 All swarm services that use the NFS on live-nfsserver-1 should be stopped when the server is rebooted. There are scripts in _/data/apps/maintenance_ on the swarm managers for stopping and starting these services.
 - `sudo apt update`
-- `sudo apt upgrade`
-- `sudo apt autoremove`
 - [on swarm manager]:
     1. `./stop-services.sh`
     1. `./stop-dbs.sh`
+- `sudo apt upgrade`
+- `sudo apt autoremove`
 - `sudo reboot`
 - [on swarm manager]:
     1. `./start-dbs.sh`
@@ -51,7 +51,6 @@ All swarm services that use the NFS on live-nfsserver-1 should be stopped when t
     1. `./start-services-2.sh`
     1. `./start-services-3.sh`
     1. `./start-services-4.sh`
-    1. `./start-services-5.sh`
 
 ## live-mail-1
 Mailserver will be down while rebooting.
