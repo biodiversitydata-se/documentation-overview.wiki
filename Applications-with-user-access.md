@@ -1,13 +1,18 @@
-* https://github.com/biodiversitydata-se
-* https://github.com/bioatlas
-* https://biodiversitydata.se/
-* https://biodiversitydata.se/wp-login.php
-* https://docs.biodiversitydata.se/wp-login.php
-* https://tools.biodiversitydata.se/wp-login.php
-* https://matomo.biodiversitydata.se/
-* https://monitoring.biodiversitydata.se/
-* https://analytics.biodiversitydata.se/
-* https://mirroreum.biodiversitydata.se/
-* https://ctzn.biodiversitydata.se
-* Safespring
+## Public
+* [SBDI](https://auth.biodiversitydata.se) - self registration
+* [Mirroreum](https://mirroreum.biodiversitydata.se) - request account from support
+
+## SBDI staff
+* [GitHub biodiversitydata-se](https://github.com/biodiversitydata-se)
+* [GitHub bioatlas](https://github.com/bioatlas)
+* [WordPress main](https://biodiversitydata.se/wp-login.php)
+* [WordPress docs](https://docs.biodiversitydata.se/wp-login.php)
+* [WordPress tools](https://tools.biodiversitydata.se/wp-login.php)
+* [Matomo](https://matomo.biodiversitydata.se/)
 * Mailserver?
+* [Pybossa](https://ctzn.biodiversitydata.se)
+
+## SBDI developers/sysadmins
+* [Safespring](https://dashboard.sto1.safespring.com)
+* [Grafana](https://monitoring.biodiversitydata.se)
+* [Metabase](https://analytics.biodiversitydata.se)
