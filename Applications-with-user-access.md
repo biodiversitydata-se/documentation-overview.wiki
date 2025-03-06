@@ -1,0 +1,13 @@
+* https://github.com/biodiversitydata-se
+* https://github.com/bioatlas
+* https://biodiversitydata.se/
+* https://biodiversitydata.se/wp-login.php
+* https://docs.biodiversitydata.se/wp-login.php
+* https://tools.biodiversitydata.se/wp-login.php
+* https://matomo.biodiversitydata.se/
+* https://monitoring.biodiversitydata.se/
+* https://analytics.biodiversitydata.se/
+* https://mirroreum.biodiversitydata.se/
+* https://ctzn.biodiversitydata.se
+* Safespring
+* Mailserver?
