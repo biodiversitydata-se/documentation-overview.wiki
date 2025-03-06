@@ -1,5 +1,5 @@
 ## Public
-* [SBDI](https://auth.biodiversitydata.se) - self registration
+* [SBDI](https://auth.biodiversitydata.se/userdetails/admin) - self registration
 * [Mirroreum](https://mirroreum.biodiversitydata.se) - request account from support
 
 ## SBDI staff
@@ -9,8 +9,8 @@
 * [WordPress docs](https://docs.biodiversitydata.se/wp-login.php)
 * [WordPress tools](https://tools.biodiversitydata.se/wp-login.php)
 * [Matomo](https://matomo.biodiversitydata.se/)
-* Mailserver?
 * [Pybossa](https://ctzn.biodiversitydata.se)
+* Mailserver aliases (`./setup.sh alias list`)
 
 ## SBDI developers/sysadmins
 * [Safespring](https://dashboard.sto1.safespring.com)
