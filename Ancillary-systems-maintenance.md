@@ -19,6 +19,6 @@ Bump versions if necessary:
     ```
   - [node_exporter](https://prometheus.io/download/)
   - [CAdvisor](https://github.com/google/cadvisor/releases)
-- Metabase
+- [Metabase](https://github.com/metabase/metabase/releases) and [analytics-db](https://www.postgresql.org/docs/release/)
 - [Matomo and MariaDB](https://github.com/biodiversitydata-se/sbdi-install/blob/main/ansible/roles/matomo/README.md#updating)
 - [Mailserver](https://github.com/docker-mailserver/docker-mailserver)
