@@ -66,3 +66,8 @@ Monitoring and analytics stacks will be down while rebooting.
 - `sudo apt autoremove`
 - `sudo reboot`
 
+## live-pipelines-X
+- `sudo apt update`
+- `sudo apt upgrade`
+- `sudo apt autoremove`
+- `sudo reboot`
