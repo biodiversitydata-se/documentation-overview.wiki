@@ -13,7 +13,7 @@ Bump versions if necessary:
     ```
     # Upgrade:
     docker plugin disable loki --force
-    docker plugin upgrade loki grafana/loki-docker-driver:3.2.1 --grant-all-permissions
+    docker plugin upgrade loki grafana/loki-docker-driver:3.4.3-amd64 --grant-all-permissions
     docker plugin enable loki
     systemctl restart docker
     ```
