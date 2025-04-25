@@ -14,6 +14,7 @@ git remote add upstream https://github.com/AtlasOfLivingAustralia/REPO.git
 - Add new configuration settings from ala-install to sbdi-install
 - Merge from upstream
   ```
+  git remote add upstream https://github.com/AtlasOfLivingAustralia/REPO.git
   git fetch upstream --no-tags
   git checkout master
   git merge upstream/master
