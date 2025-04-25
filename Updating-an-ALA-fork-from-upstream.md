@@ -23,7 +23,7 @@ git remote add upstream https://github.com/AtlasOfLivingAustralia/REPO.git
 - Run locally and ensure applications starts and is working properly
 - Look through the *SBDI modifications* issue to see if anything has been resolved upstream
 - Run locally in Docker
-- Bump github actions if needed
+- Bump github actions and Dockerize if needed
 - Make a new release
 - Deploy new docker image and configuration
 
