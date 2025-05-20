@@ -17,6 +17,7 @@ Bump versions if necessary:
     docker plugin enable loki
     systemctl restart docker
     ```
+  - [Grafana Alloy](https://github.com/grafana/alloy/releases)
   - [node_exporter](https://prometheus.io/download/)
   - [CAdvisor](https://github.com/google/cadvisor/releases)
 - [Metabase](https://github.com/metabase/metabase/releases) and [analytics-db](https://www.postgresql.org/docs/release/)
