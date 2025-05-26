@@ -19,3 +19,6 @@ https://search.google.com/search-console
 
 ### Matomo
 https://matomo.biodiversitydata.se/
+
+### Analytics
+https://analytics.biodiversitydata.se/
