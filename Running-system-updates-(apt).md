@@ -6,8 +6,11 @@ Both live-gateways are used in the DNS so there will be downtime while rebooting
 - `sudo reboot`
 
 ## live-dockerswarm-X
-It's recommended to update the swarm leader last so that the leader only have to change once.
+It's recommended to update the swarm leader last so that the leader only has to change once. Also, it's best to not restart the leader while it actually is the leader. Avoiding this can be achieved by demoting the leader (so that another node becomes leader) and then promoting it again. It's important to wait a minute or so between these commands and also before actually restarting the node.
+- [on swarm manager]: `docker node demote live-dockerswarm-X`
+- [on swarm manager]: `docker node promote live-dockerswarm-X`
 
+Proceed with:
 - Change haproxy state to MAINT
   - This will stop all traffic to the proxy on that machine
 - [on swarm manager]: `docker node update --availability drain live-dockerswarm-X`
