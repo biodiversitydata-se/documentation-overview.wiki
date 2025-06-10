@@ -4,7 +4,35 @@ These steps can be followed to re-create (or create from scratch) the Docker swa
 * In HAProxy, put all proxies except one in `maint`state. This will make it easier when starting the up the stacks.
 
 ## Tear-down
-* Run `docker stack rm [stack]` on all stacks
+* Run `docker stack rm [stack]` on all stacks (in this suggested order)
+  - analytics
+  - regions
+  - dashboard
+  - collectory
+  - image-service
+  - spatial-hub
+  - spatial-service
+  - ala-bie-hub
+  - bie-index
+  - ala-hub
+  - biocache-service
+  - sds
+  - sensitive-data-service
+  - logger
+  - data-quality-filter-service
+  - namematching-service
+  - specieslist-webapp
+  - ala-cas-5
+  - userdetails
+  - apikey
+  - solrcloud
+  - api-docs
+  - web
+  - wordpress
+  - static
+  - matomo
+  - proxy
+
 * Confirm with `docker stack ls`/`docker service ls`
 * Run `docker swarm leave` on all worker nodes
 * Run `docker node demote [node]` for all manager nodes except one
@@ -95,3 +123,9 @@ These steps can be followed to re-create (or create from scratch) the Docker swa
   ```
 
 ## Aftermath
+* Restore proxy config and reload nginx on managers in `maint`-state
+  ```
+  sudo mv *.conf ..
+  docker exec -it proxy_proxy.XXX nginx -s reload
+  ```
+* Put them back in `ready`-state in HAProxy
