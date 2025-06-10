@@ -1,7 +1,7 @@
 These steps can be followed to re-create (or create from scratch) the Docker swarm.
 
 ## Preparations
-
+* In HAProxy, put all proxies except one in `maint`state. This will make it easier when starting the up the stacks.
 
 ## Tear-down
 * Run `docker stack rm [stack]` on all stacks
@@ -26,5 +26,72 @@ These steps can be followed to re-create (or create from scratch) the Docker swa
 * Run `docker node update --label-add type=solrcloud [node]` for all nodes that run the Solrcloud
 
 ## Deploy apps
+* Remove config files from `/data/apps/proxy/conf.d` on all manager nodes
+  ```
+  cd /data/apps/proxy/conf.d
+  sudo mkdir tmp
+  sudo mv *.conf tmp/
+  ```
+* On the manager node that is still in `ready`-state in HAProxy, put back the _catch-all.conf
+  ```
+  cd /data/apps/proxy/conf.d/tmp
+  sudo mv _catch-all.conf ..
+  ```
+* Deploy the proxy stack and verify that it starts
+* Deploy the following stacks
+  - api-docs
+  - web
+  - wordpress
+  - static
+  - matomo
+  - solrcloud
+* Restore proxy config and reload nginx
+  ```
+  sudo mv api.conf web.conf biodiversitydata.conf docs.conf tools.conf static.conf matomo.conf ..
+  docker exec -it proxy_proxy.XXX nginx -s reload
+  ```
+* Deploy the following stacks
+  - ala-cas-5
+  - userdetails
+  - apikey
+* Restore proxy config and reload nginx
+  ```
+  sudo mv auth.conf ..
+  docker exec -it proxy_proxy.XXX nginx -s reload
+  ```
+* Deploy the following stacks
+  - logger
+  - data-quality-filter-service
+  - namematching-service
+  - specieslist-webapp
+* Restore proxy config and reload nginx
+  ```
+  sudo mv logger.conf data-quality-service.conf namematching.conf lists.conf ..
+  docker exec -it proxy_proxy.XXX nginx -s reload
+  ```
+* Deploy the following stacks
+  - biocache-service
+  - ala-hub
+  - sds
+  - sensitive-data-service
+* Restore proxy config and reload nginx
+  ```
+  sudo mv records.conf sds.conf sensitive.conf ..
+  docker exec -it proxy_proxy.XXX nginx -s reload
+  ```
+* Deploy the following stacks
+  - collectory
+  - spatial-service
+  - spatial-hub
+  - bie-index
+  - ala-bie-hub
+  - image-service
+  - regions
+  - dashboard
+* Restore proxy config and reload nginx
+  ```
+  sudo mv *.conf ..
+  docker exec -it proxy_proxy.XXX nginx -s reload
+  ```
 
 ## Aftermath
