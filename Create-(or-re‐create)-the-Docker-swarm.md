@@ -46,6 +46,7 @@ These steps can be followed to re-create (or create from scratch) the Docker swa
 ## Create
 * Run `docker swarm init --advertise-addr [ip]`
 * Run `docker network create -d overlay --attachable basnet`
+* Run `docker swarm update --task-history-limit 3`
 * Run `docker swarm join-token manager`
 * Run `docker swarm join` on the nodes that are going to be managers (using the token from the previous command)
 * Run `docker swarm join-token worker`
