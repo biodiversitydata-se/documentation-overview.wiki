@@ -22,6 +22,11 @@ curl -X POST "http://live-solrcloud-1:8973/solr/admin/collections?action=ADDREPL
 curl -X POST "http://live-solrcloud-1:8973/solr/admin/collections?action=ADDREPLICA&collection=biocache&shard=shard3&node=live-solrcloud-3:8973_solr"
 ```
 
+Delete replica (can be used if index gets corrupted):
+```
+curl -X POST http://live-solrcloud-1:8973/solr/admin/collections?action=DELETEREPLICA&collection=biocache&shard=shard1&replica=core_node3&onlyIfDown=true
+```
+
 Set preferred leader:
 ```
 curl -X POST "http://live-solrcloud-1:8973/solr/admin/collections?action=ADDREPLICAPROP&shard=shard1&collection=biocache&replica=core_node3&property=preferredLeader&property.value=true"
