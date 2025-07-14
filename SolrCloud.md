@@ -29,7 +29,7 @@ curl -X POST http://live-solrcloud-1:8973/solr/admin/collections?action=DELETERE
 
 Set preferred leader:
 ```
-curl -X POST "http://live-solrcloud-1:8973/solr/admin/collections?action=ADDREPLICAPROP&shard=shard1&collection=biocache&replica=core_node3&property=preferredLeader&property.value=true"
+curl -X POST "http://live-solrcloud-1:8973/solr/admin/collections?action=ADDREPLICAPROP&shard=shard1&collection=biocache&replica=core_node14&property=preferredLeader&property.value=true"
 curl -X POST "http://live-solrcloud-1:8973/solr/admin/collections?action=ADDREPLICAPROP&shard=shard2&collection=biocache&replica=core_node5&property=preferredLeader&property.value=true"
 curl -X POST "http://live-solrcloud-1:8973/solr/admin/collections?action=ADDREPLICAPROP&shard=shard3&collection=biocache&replica=core_node6&property=preferredLeader&property.value=true"
 ```
