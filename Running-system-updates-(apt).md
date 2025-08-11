@@ -55,6 +55,13 @@ All swarm services that use the NFS on live-nfsserver-1 should be stopped when t
     1. `./start-services-3.sh`
     1. `./start-services-4.sh`
 
+## live-asvportal-1
+ASV Portal will be down while rebooting.
+- `sudo apt update`
+- `sudo apt upgrade`
+- `sudo apt autoremove`
+- `sudo reboot`
+
 ## live-mail-1
 Mailserver will be down while rebooting.
 - `sudo apt update`
