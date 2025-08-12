@@ -15,7 +15,7 @@ Modify collection properties:
 curl -X POST "http://live-solrcloud-1:8973/solr/admin/collections?action=MODIFYCOLLECTION&collection=biocache&replicationFactor=2&maxShardsPerNode=2"
 ```
 
-Add replica:
+Add replicas:
 ```
 curl -X POST "http://live-solrcloud-1:8973/solr/admin/collections?action=ADDREPLICA&collection=biocache&shard=shard1&node=live-solrcloud-2:8973_solr"
 curl -X POST "http://live-solrcloud-1:8973/solr/admin/collections?action=ADDREPLICA&collection=biocache&shard=shard2&node=live-solrcloud-1:8973_solr"
@@ -24,7 +24,7 @@ curl -X POST "http://live-solrcloud-1:8973/solr/admin/collections?action=ADDREPL
 
 Delete replica (can be used if index gets corrupted):
 ```
-curl -X POST http://live-solrcloud-1:8973/solr/admin/collections?action=DELETEREPLICA&collection=biocache&shard=shard1&replica=core_node3&onlyIfDown=true
+curl -X POST "http://live-solrcloud-1:8973/solr/admin/collections?action=DELETEREPLICA&collection=biocache&shard=shard1&replica=core_node3&onlyIfDown=true"
 ```
 
 Set preferred leader:
