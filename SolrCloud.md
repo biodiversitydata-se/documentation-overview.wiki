@@ -22,16 +22,18 @@ curl -X POST "http://live-solrcloud-1:8973/solr/admin/collections?action=ADDREPL
 curl -X POST "http://live-solrcloud-1:8973/solr/admin/collections?action=ADDREPLICA&collection=biocache&shard=shard3&node=live-solrcloud-3:8973_solr"
 ```
 
-Delete replica (can be used if index gets corrupted):
+Delete replica (when ingesting large datasets or if index gets corrupted):
 ```
-curl -X POST "http://live-solrcloud-1:8973/solr/admin/collections?action=DELETEREPLICA&collection=biocache&shard=shard1&replica=core_node3&onlyIfDown=true"
+curl -X POST "http://live-solrcloud-1:8973/solr/admin/collections?action=DELETEREPLICA&collection=biocache&shard=shard1&replica=core_node16"
+curl -X POST "http://live-solrcloud-1:8973/solr/admin/collections?action=DELETEREPLICA&collection=biocache&shard=shard2&replica=core_node18"
+curl -X POST "http://live-solrcloud-1:8973/solr/admin/collections?action=DELETEREPLICA&collection=biocache&shard=shard3&replica=core_node20"
 ```
 
 Set preferred leader:
 ```
-curl -X POST "http://live-solrcloud-1:8973/solr/admin/collections?action=ADDREPLICAPROP&shard=shard1&collection=biocache&replica=core_node14&property=preferredLeader&property.value=true"
-curl -X POST "http://live-solrcloud-1:8973/solr/admin/collections?action=ADDREPLICAPROP&shard=shard2&collection=biocache&replica=core_node5&property=preferredLeader&property.value=true"
-curl -X POST "http://live-solrcloud-1:8973/solr/admin/collections?action=ADDREPLICAPROP&shard=shard3&collection=biocache&replica=core_node6&property=preferredLeader&property.value=true"
+curl -X POST "http://live-solrcloud-1:8973/solr/admin/collections?action=ADDREPLICAPROP&collection=biocache&shard=shard1&replica=core_node14&property=preferredLeader&property.value=true"
+curl -X POST "http://live-solrcloud-1:8973/solr/admin/collections?action=ADDREPLICAPROP&collection=biocache&shard=shard2&replica=core_node5&property=preferredLeader&property.value=true"
+curl -X POST "http://live-solrcloud-1:8973/solr/admin/collections?action=ADDREPLICAPROP&collection=biocache&shard=shard3&replica=core_node6&property=preferredLeader&property.value=true"
 ```
 
 Rebalance leaders:
