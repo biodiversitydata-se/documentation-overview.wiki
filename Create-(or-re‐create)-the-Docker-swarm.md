@@ -30,6 +30,7 @@ These steps can be followed to re-create (or create from scratch) the Docker swa
   - web
   - wordpress
   - static
+  - bioatlas
   - matomo
   - proxy
 
@@ -72,6 +73,7 @@ These steps can be followed to re-create (or create from scratch) the Docker swa
   - web
   - wordpress
   - static
+  - bioatlas
   - matomo
   - solrcloud
 * Restore proxy config and reload nginx
