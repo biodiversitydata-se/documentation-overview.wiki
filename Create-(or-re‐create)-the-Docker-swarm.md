@@ -16,7 +16,6 @@ These steps can be followed to re-create (or create from scratch) the Docker swa
   - bie-index
   - ala-hub
   - biocache-service
-  - sds
   - sensitive-data-service
   - logger
   - data-quality-filter-service
@@ -78,7 +77,7 @@ These steps can be followed to re-create (or create from scratch) the Docker swa
   - solrcloud
 * Restore proxy config and reload nginx
   ```
-  sudo mv api.conf web.conf biodiversitydata.conf docs.conf tools.conf static.conf matomo.conf ..
+  sudo mv api.conf web.conf biodiversitydata.conf docs.conf tools.conf static.conf bioatlas.conf matomo.conf sds.conf ..
   docker exec -it proxy_proxy.XXX nginx -s reload
   ```
 * Deploy the following stacks
@@ -103,11 +102,10 @@ These steps can be followed to re-create (or create from scratch) the Docker swa
 * Deploy the following stacks
   - biocache-service
   - ala-hub
-  - sds
   - sensitive-data-service
 * Restore proxy config and reload nginx
   ```
-  sudo mv records.conf sds.conf sensitive.conf ..
+  sudo mv records.conf sensitive.conf ..
   docker exec -it proxy_proxy.XXX nginx -s reload
   ```
 * Deploy the following stacks
