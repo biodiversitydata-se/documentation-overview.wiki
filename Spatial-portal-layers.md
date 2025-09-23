@@ -44,3 +44,15 @@ zip world-countries.zip world-countries.*
 
 ## Naturvårdsverket
 Source: https://skyddadnatur.naturvardsverket.se/
+
+Layer: [nationalparker](https://spatial.biodiversitydata.se/ws/layers/view/more/nationalparker)  
+Source: https://geodatakatalogen.naturvardsverket.se/geonetwork/srv/swe/catalog.search#/metadata/bfc33845-ffb9-4835-8355-76af3773d4e0  
+Updated: 2025-09-23
+```
+```
+
+Layer: [naturreservat](https://spatial.biodiversitydata.se/ws/layers/view/more/naturreservat)  
+Source: https://geodatakatalogen.naturvardsverket.se/geonetwork/srv/swe/catalog.search#/metadata/2921b01a-0baf-4702-a89f-9c5626c97844  
+Updated: 2025-09-23
+```
+```
