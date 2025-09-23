@@ -49,10 +49,14 @@ Layer: [nationalparker](https://spatial.biodiversitydata.se/ws/layers/view/more/
 Source: https://geodatakatalogen.naturvardsverket.se/geonetwork/srv/swe/catalog.search#/metadata/bfc33845-ffb9-4835-8355-76af3773d4e0  
 Updated: 2025-09-23
 ```
+docker run --rm -v /home:/home ghcr.io/osgeo/gdal:ubuntu-small-latest ogr2ogr -t_srs EPSG:4326 -lco ENCODING=ISO8859-1 $PWD/NP/nationalparker.shp $PWD/NP/NP_polygon.shp
+zip nationalparker.zip nationalparker.*
 ```
 
 Layer: [naturreservat](https://spatial.biodiversitydata.se/ws/layers/view/more/naturreservat)  
 Source: https://geodatakatalogen.naturvardsverket.se/geonetwork/srv/swe/catalog.search#/metadata/2921b01a-0baf-4702-a89f-9c5626c97844  
 Updated: 2025-09-23
 ```
+docker run --rm -v /home:/home ghcr.io/osgeo/gdal:ubuntu-small-latest ogr2ogr -t_srs EPSG:4326 -lco ENCODING=ISO8859-1 $PWD/NR/naturreservat.shp $PWD/NR/NR_polygon.shp
+zip naturreservat.zip naturreservat.*
 ```
