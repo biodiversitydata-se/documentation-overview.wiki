@@ -113,22 +113,30 @@ Layer: [skyddade_ramsar](https://spatial.biodiversitydata.se/ws/layers/view/more
 Source: https://geodatakatalogen.naturvardsverket.se/geonetwork/srv/swe/catalog.search#/metadata/f2d8691f-8b75-4a62-8d94-7cb1982cceea  
 Updated: 2025-09-24
 ```
+docker run --rm -v /home:/home ghcr.io/osgeo/gdal:ubuntu-small-latest ogr2ogr -t_srs EPSG:4326 -lco ENCODING=ISO8859-1 $PWD/skyddade_ramsar.shp $PWD/RAMSAR.shp
+zip skyddade_ramsar.zip skyddade_ramsar.*
 ```
 
 Layer: [skyddade_marina](https://spatial.biodiversitydata.se/ws/layers/view/more/skyddade_marina)  
 Source: https://geodatakatalogen.naturvardsverket.se/geonetwork/srv/swe/catalog.search#/metadata/39948786-a278-4cdb-8b95-2ce99f941f65  
 Updated: 2025-09-24
 ```
+docker run --rm -v /home:/home ghcr.io/osgeo/gdal:ubuntu-small-latest ogr2ogr -t_srs EPSG:4326 -lco ENCODING=ISO8859-1 $PWD/PS_OSPAR/skyddade_marina.shp $PWD/PS_OSPAR/PS_OSPAR.shp
+zip skyddade_marina.zip skyddade_marina.*
 ```
 
 Layer: [varldsarv](https://spatial.biodiversitydata.se/ws/layers/view/more/varldsarv)  
 Source: https://geodatakatalogen.naturvardsverket.se/geonetwork/srv/swe/catalog.search#/metadata/f57de73f-0ce0-4be0-a638-5778bec38cde  
 Updated: 2025-09-24
 ```
+docker run --rm -v /home:/home ghcr.io/osgeo/gdal:ubuntu-small-latest ogr2ogr -t_srs EPSG:4326 -lco ENCODING=ISO8859-1 $PWD/varldsarv.shp $PWD/VARLDSARV.shp
+zip varldsarv.zip varldsarv.*
 ```
 
 Layer: [biosfarsomraden](https://spatial.biodiversitydata.se/ws/layers/view/more/biosfarsomraden)  
 Source: https://geodatakatalogen.naturvardsverket.se/geonetwork/srv/swe/catalog.search#/metadata/bc2ce857-fa87-42f6-8870-fbdc3a9b113e  
 Updated: 2025-09-24
 ```
+docker run --rm -v /home:/home ghcr.io/osgeo/gdal:ubuntu-small-latest ogr2ogr -t_srs EPSG:4326 -lco ENCODING=ISO8859-1 $PWD/biosfarsomraden.shp $PWD/BIOSFARSOMRADEN.shp
+zip biosfarsomraden.zip biosfarsomraden.*
 ```
