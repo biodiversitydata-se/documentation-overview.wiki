@@ -45,6 +45,12 @@ zip world-countries.zip world-countries.*
 ## Naturvårdsverket
 Source: https://skyddadnatur.naturvardsverket.se/
 
+Layer: [tilltradesforbud](https://spatial.biodiversitydata.se/ws/layers/view/more/tilltradesforbud)  
+Source: https://geodatakatalogen.naturvardsverket.se/geonetwork/srv/swe/catalog.search#/metadata/F2554ED6-3A9B-4955-B4AC-D61B35026C88  
+Updated: 2025-09-23
+```
+```
+
 Layer: [nationalparker](https://spatial.biodiversitydata.se/ws/layers/view/more/nationalparker)  
 Source: https://geodatakatalogen.naturvardsverket.se/geonetwork/srv/swe/catalog.search#/metadata/bfc33845-ffb9-4835-8355-76af3773d4e0  
 Updated: 2025-09-23
@@ -60,3 +66,34 @@ Updated: 2025-09-23
 docker run --rm -v /home:/home ghcr.io/osgeo/gdal:ubuntu-small-latest ogr2ogr -t_srs EPSG:4326 -lco ENCODING=ISO8859-1 $PWD/NR/naturreservat.shp $PWD/NR/NR_polygon.shp
 zip naturreservat.zip naturreservat.*
 ```
+
+Layer: [naturvardsomraden](https://spatial.biodiversitydata.se/ws/layers/view/more/naturvardsomraden)  
+Source: https://geodatakatalogen.naturvardsverket.se/geonetwork/srv/swe/catalog.search#/metadata/dd8371a0-f692-44e3-bd0b-25de8dee8906  
+Updated: 2025-09-23
+```
+```
+
+Layer: [dvo_polygon](https://spatial.biodiversitydata.se/ws/layers/view/more/dvo_polygon)  
+Source: https://geodatakatalogen.naturvardsverket.se/geonetwork/srv/swe/catalog.search#/metadata/b4bb8837-8980-4093-be7e-c09f650df996  
+Updated: 2025-09-23
+```
+```
+
+Layer: [kulturreservat](https://spatial.biodiversitydata.se/ws/layers/view/more/kulturreservat)  
+Source: https://geodatakatalogen.naturvardsverket.se/geonetwork/srv/swe/catalog.search#/metadata/55d17118-f977-46c9-8691-20baf657796e  
+Updated: 2025-09-23
+```
+```
+
+Layer: [vso_polygon](https://spatial.biodiversitydata.se/ws/layers/view/more/vso_polygon)  
+Source: https://geodatakatalogen.naturvardsverket.se/geonetwork/srv/swe/catalog.search#/metadata/ae8d79d2-a799-4e1b-b500-05747a428816  
+Updated: 2025-09-23
+```
+```
+
+Layer: [obo_polygon](https://spatial.biodiversitydata.se/ws/layers/view/more/obo_polygon)  
+Source: https://geodatakatalogen.naturvardsverket.se/geonetwork/srv/swe/catalog.search#/metadata/c3dd73b1-1c82-4db5-aac3-c8c6f240fa25  
+Updated: 2025-09-23
+```
+```
+
