@@ -49,6 +49,8 @@ Layer: [tilltradesforbud](https://spatial.biodiversitydata.se/ws/layers/view/mor
 Source: https://geodatakatalogen.naturvardsverket.se/geonetwork/srv/swe/catalog.search#/metadata/F2554ED6-3A9B-4955-B4AC-D61B35026C88  
 Updated: 2025-09-23
 ```
+docker run --rm -v /home:/home ghcr.io/osgeo/gdal:ubuntu-small-latest ogr2ogr -t_srs EPSG:4326 -lco ENCODING=ISO8859-1 $PWD/tilltradesforbud.shp $PWD/Tilltradesforbud.shp
+zip tilltradesforbud.zip tilltradesforbud.*
 ```
 
 Layer: [nationalparker](https://spatial.biodiversitydata.se/ws/layers/view/more/nationalparker)  
@@ -71,29 +73,39 @@ Layer: [naturvardsomraden](https://spatial.biodiversitydata.se/ws/layers/view/mo
 Source: https://geodatakatalogen.naturvardsverket.se/geonetwork/srv/swe/catalog.search#/metadata/dd8371a0-f692-44e3-bd0b-25de8dee8906  
 Updated: 2025-09-23
 ```
+docker run --rm -v /home:/home ghcr.io/osgeo/gdal:ubuntu-small-latest ogr2ogr -t_srs EPSG:4326 -lco ENCODING=ISO8859-1 $PWD/NVO/naturvardsomraden.shp $PWD/NVO/NVO_polygon.shp
+zip naturvardsomraden.zip naturvardsomraden.*
 ```
 
 Layer: [dvo_polygon](https://spatial.biodiversitydata.se/ws/layers/view/more/dvo_polygon)  
 Source: https://geodatakatalogen.naturvardsverket.se/geonetwork/srv/swe/catalog.search#/metadata/b4bb8837-8980-4093-be7e-c09f650df996  
 Updated: 2025-09-23
 ```
+docker run --rm -v /home:/home ghcr.io/osgeo/gdal:ubuntu-small-latest ogr2ogr -t_srs EPSG:4326 -lco ENCODING=ISO8859-1 $PWD/DVO/dvo_polygon.shp $PWD/DVO/DVO_polygon.shp
+zip dvo_polygon.zip dvo_polygon.*
 ```
 
 Layer: [kulturreservat](https://spatial.biodiversitydata.se/ws/layers/view/more/kulturreservat)  
 Source: https://geodatakatalogen.naturvardsverket.se/geonetwork/srv/swe/catalog.search#/metadata/55d17118-f977-46c9-8691-20baf657796e  
 Updated: 2025-09-23
 ```
+docker run --rm -v /home:/home ghcr.io/osgeo/gdal:ubuntu-small-latest ogr2ogr -t_srs EPSG:4326 -lco ENCODING=ISO8859-1 $PWD/KR/kulturreservat.shp $PWD/KR/KR_polygon.shp
+zip kulturreservat.zip kulturreservat.*
 ```
 
 Layer: [vso_polygon](https://spatial.biodiversitydata.se/ws/layers/view/more/vso_polygon)  
 Source: https://geodatakatalogen.naturvardsverket.se/geonetwork/srv/swe/catalog.search#/metadata/ae8d79d2-a799-4e1b-b500-05747a428816  
 Updated: 2025-09-23
 ```
+docker run --rm -v /home:/home ghcr.io/osgeo/gdal:ubuntu-small-latest ogr2ogr -t_srs EPSG:4326 -lco ENCODING=ISO8859-1 $PWD/VSO/vso_polygon.shp $PWD/VSO/VSO_polygon.shp
+zip vso_polygon.zip vso_polygon.*
 ```
 
 Layer: [obo_polygon](https://spatial.biodiversitydata.se/ws/layers/view/more/obo_polygon)  
 Source: https://geodatakatalogen.naturvardsverket.se/geonetwork/srv/swe/catalog.search#/metadata/c3dd73b1-1c82-4db5-aac3-c8c6f240fa25  
 Updated: 2025-09-23
 ```
+docker run --rm -v /home:/home ghcr.io/osgeo/gdal:ubuntu-small-latest ogr2ogr -t_srs EPSG:4326 -lco ENCODING=ISO8859-1 $PWD/OBO/obo_polygon.shp $PWD/OBO/OBO_polygon.shp
+zip obo_polygon.zip obo_polygon.*
 ```
 
