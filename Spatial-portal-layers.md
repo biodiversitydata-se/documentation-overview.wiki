@@ -169,10 +169,7 @@ Layer: [naturgeografiska_regioner](https://spatial.biodiversitydata.se/ws/layers
 Source: https://geodatakatalogen.naturvardsverket.se/geonetwork/srv/swe/catalog.search#/metadata/014dd8f9-bf3f-4682-8f40-aaf2ea18a97b  
 Updated: 2025-09-24
 ```
+docker run --rm -v /home:/home ghcr.io/osgeo/gdal:ubuntu-small-latest ogr2ogr -t_srs EPSG:4326 -lco ENCODING=ISO8859-1 $PWD/naturgeografiska_regioner.shp $PWD/SE_BR_NaturgeografiskaRegioner.gml Bio-geographicalRegion
+zip naturgeografiska_regioner.zip naturgeografiska_regioner.*
 ```
 
-Layer: [myrtyper](https://spatial.biodiversitydata.se/ws/layers/view/more/myrtyper)  
-Source: https://geodatakatalogen.naturvardsverket.se/geonetwork/srv/swe/catalog.search#/metadata/014dd8f9-bf3f-4682-8f40-aaf2ea18a97b  
-Updated: 2025-09-24
-```
-```
