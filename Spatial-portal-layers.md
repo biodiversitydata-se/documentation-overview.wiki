@@ -109,22 +109,12 @@ docker run --rm -v /home:/home ghcr.io/osgeo/gdal:ubuntu-small-latest ogr2ogr -t
 zip obo_polygon.zip obo_polygon.*
 ```
 
-Layer: [natura2000_spa](https://spatial.biodiversitydata.se/ws/layers/view/more/natura2000_spa)  
-Source: https://geodatakatalogen.naturvardsverket.se/geonetwork/srv/swe/catalog.search#/metadata/a80bf3d7-e70c-42d1-9b8d-8148e53e011d  
-Updated: 2025-09-24
-```
-```
-
-Layer: [natura2000_sci](https://spatial.biodiversitydata.se/ws/layers/view/more/natura2000_sci)  
-Source: https://geodatakatalogen.naturvardsverket.se/geonetwork/srv/swe/catalog.search#/metadata/945e918f-8426-4155-8fd6-3f780a85dd8f  
-Updated: 2025-09-24
-```
-```
-
 Layer: [skyddade_marina_helcom](https://spatial.biodiversitydata.se/ws/layers/view/more/skyddade_marina_helcom)  
 Source: https://geodatakatalogen.naturvardsverket.se/geonetwork/srv/swe/catalog.search#/metadata/834a442f-310f-4d2d-bd12-d8978d9683c5  
 Updated: 2025-09-24
 ```
+docker run --rm -v /home:/home ghcr.io/osgeo/gdal:ubuntu-small-latest ogr2ogr -t_srs EPSG:4326 -lco ENCODING=ISO8859-1 $PWD/PS_HELCOM/skyddade_marina_helcom.shp $PWD/PS_HELCOM/PS_HELCOM.shp
+zip skyddade_marina_helcom.zip skyddade_marina_helcom.*
 ```
 
 Layer: [skyddade_ramsar](https://spatial.biodiversitydata.se/ws/layers/view/more/skyddade_ramsar)  
