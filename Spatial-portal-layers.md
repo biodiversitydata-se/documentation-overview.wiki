@@ -145,16 +145,22 @@ Layer: [riksintresse_naturvard](https://spatial.biodiversitydata.se/ws/layers/vi
 Source: https://geodatakatalogen.naturvardsverket.se/geonetwork/srv/swe/catalog.search#/metadata/fb9ff32f-b6f8-4d8e-ac5c-20ebb0986908  
 Updated: 2025-09-24
 ```
+docker run --rm -v /home:/home ghcr.io/osgeo/gdal:ubuntu-small-latest ogr2ogr -t_srs EPSG:4326 -lco ENCODING=ISO8859-1 $PWD/riksintresse_naturvard.shp $PWD/RIKSINTRESSE_NATURVARD.shp
+zip riksintresse_naturvard.zip riksintresse_naturvard.*
 ```
 
 Layer: [riksintresse_friluftsliv](https://spatial.biodiversitydata.se/ws/layers/view/more/riksintresse_friluftsliv)  
 Source: https://geodatakatalogen.naturvardsverket.se/geonetwork/srv/swe/catalog.search#/metadata/22afb5cb-cdb0-4f3a-8b0f-a34344285864  
 Updated: 2025-09-24
 ```
+docker run --rm -v /home:/home ghcr.io/osgeo/gdal:ubuntu-small-latest ogr2ogr -t_srs EPSG:4326 -lco ENCODING=ISO8859-1 $PWD/riksintresse_friluftsliv.shp $PWD/RIKSINTRESSE_FRILUFTSLIV.shp
+zip riksintresse_friluftsliv.zip riksintresse_friluftsliv.*
 ```
 
 Layer: [statliga_skogar](https://spatial.biodiversitydata.se/ws/layers/view/more/statliga_skogar)  
 Source: https://geodatakatalogen.naturvardsverket.se/geonetwork/srv/swe/catalog.search#/metadata/3919E66E-2E09-440D-9171-B5074DF0C0ED  
 Updated: 2025-09-24
 ```
+docker run --rm -v /home:/home ghcr.io/osgeo/gdal:ubuntu-small-latest ogr2ogr -t_srs EPSG:4326 -lco ENCODING=ISO8859-1 $PWD/statliga_skogar.shp $PWD/SNUS.shp
+zip statliga_skogar.zip statliga_skogar.*
 ```
