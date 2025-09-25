@@ -109,14 +109,6 @@ docker run --rm -v /home:/home ghcr.io/osgeo/gdal:ubuntu-small-latest ogr2ogr -t
 zip obo_polygon.zip obo_polygon.*
 ```
 
-Layer: [skyddade_marina_helcom](https://spatial.biodiversitydata.se/ws/layers/view/more/skyddade_marina_helcom)  
-Source: https://geodatakatalogen.naturvardsverket.se/geonetwork/srv/swe/catalog.search#/metadata/834a442f-310f-4d2d-bd12-d8978d9683c5  
-Updated: 2025-09-24
-```
-docker run --rm -v /home:/home ghcr.io/osgeo/gdal:ubuntu-small-latest ogr2ogr -t_srs EPSG:4326 -lco ENCODING=ISO8859-1 $PWD/PS_HELCOM/skyddade_marina_helcom.shp $PWD/PS_HELCOM/PS_HELCOM.shp
-zip skyddade_marina_helcom.zip skyddade_marina_helcom.*
-```
-
 Layer: [skyddade_ramsar](https://spatial.biodiversitydata.se/ws/layers/view/more/skyddade_ramsar)  
 Source: https://geodatakatalogen.naturvardsverket.se/geonetwork/srv/swe/catalog.search#/metadata/f2d8691f-8b75-4a62-8d94-7cb1982cceea  
 Updated: 2025-09-24
@@ -181,3 +173,10 @@ docker run --rm -v /home:/home ghcr.io/osgeo/gdal:ubuntu-small-latest ogr2ogr -t
 zip naturgeografiska_regioner.zip naturgeografiska_regioner.*
 ```
 
+Layer: [bio_region_arthab](https://spatial.biodiversitydata.se/ws/layers/view/more/bio_region_arthab)  
+Updated: 2019-11-02  
+Sep 2025: Download from https://geodatakatalogen.naturvardsverket.se/geonetwork/srv/swe/catalog.search#/metadata/014dd8f9-bf3f-4682-8f40-aaf2ea18a97b gives 404  
+
+Layer: [myrtyper](https://spatial.biodiversitydata.se/ws/layers/view/more/myrtyper)  
+Updated: 2019-11-02  
+Sep 2025: Download from https://geodatakatalogen.naturvardsverket.se/geonetwork/srv/swe/catalog.search#/metadata/014dd8f9-bf3f-4682-8f40-aaf2ea18a97b gives weird data in the Arabian Sea
