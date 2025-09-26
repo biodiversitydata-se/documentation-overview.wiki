@@ -180,3 +180,15 @@ Sep 2025: Download from https://geodatakatalogen.naturvardsverket.se/geonetwork/
 Layer: [myrtyper](https://spatial.biodiversitydata.se/ws/layers/view/more/myrtyper)  
 Updated: 2019-11-02  
 Sep 2025: Download from https://geodatakatalogen.naturvardsverket.se/geonetwork/srv/swe/catalog.search#/metadata/014dd8f9-bf3f-4682-8f40-aaf2ea18a97b gives weird data in the Arabian Sea
+
+## Baltic Sea Bathymetry Database
+Source: https://www.bshc.pro/data/
+
+Layer: [bathymetry-baltic](https://spatial.biodiversitydata.se/ws/layers/view/more/bathymetry-baltic)  
+Updated: 2025-09-26  
+```
+docker run --rm -v /home:/home ghcr.io/osgeo/gdal:ubuntu-small-latest gdal raster reproject --dst-crs=EPSG:4326 $PWD/bsbd-0.9.3_3035_clip.tif $PWD/bsbd-0.9.3_4326_clip.tif --overwrite
+docker run --rm -v /home:/home ghcr.io/osgeo/gdal:ubuntu-small-latest gdal_translate $PWD/bsbd-0.9.3_4326_clip.tif $PWD/bathymetry-baltic.bil
+zip bathymetry-baltic.zip bathymetry-baltic.*
+```
+(You may, for some reason, need to run `gdal_translate` twice to create the *.prj file)
