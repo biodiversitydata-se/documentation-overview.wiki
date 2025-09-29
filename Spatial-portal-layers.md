@@ -252,3 +252,14 @@ Updated: 2025-09-29
 docker run --rm -v /home:/home ghcr.io/osgeo/gdal:ubuntu-small-latest ogr2ogr -t_srs EPSG:4326 -lco ENCODING=ISO8859-1 $PWD/grundvatten.shp $PWD/vm.VISS_GW_MKN_C3.shp
 zip grundvatten.zip grundvatten.*
 ```
+
+## Havs- och vattenmyndigheten
+
+Layer: [fisk_och_musselvatten](https://spatial.biodiversitydata.se/ws/layers/view/more/fisk_och_musselvatten)  
+Source: https://www.havochvatten.se/data-kartor-och-rapporter/data-och-statistik/havskatten/visa-datamangd.html?esc_entry=10&esc_context=public  
+Updated: 2025-09-29
+```
+docker run --rm -v /home:/home ghcr.io/osgeo/gdal:ubuntu-small-latest ogr2ogr -t_srs EPSG:4326 -lco ENCODING=ISO8859-1 $PWD/fisk_och_musselvatten.shp $PWD/geopackage/fisk-och-musselvatten.gpkg fisk-och-musselvatten
+zip fisk_och_musselvatten.zip fisk_och_musselvatten.*
+```
+
