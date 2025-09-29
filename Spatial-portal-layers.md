@@ -199,16 +199,22 @@ Layer: [skssumpskogar](https://spatial.biodiversitydata.se/ws/layers/view/more/s
 Source: https://www.dataportal.se/datasets/778_a85cfc0919bb0c420a0d1c8083a44b49  
 Updated: 2025-09-29
 ```
+docker run --rm -v /home:/home ghcr.io/osgeo/gdal:ubuntu-small-latest ogr2ogr -t_srs EPSG:4326 -lco ENCODING=ISO8859-1 $PWD/skssumpskogar.shp $PWD/sksSumpskogar.gpkg SumpskogYta
+zip skssumpskogar.zip skssumpskogar.*
 ```
 
 Layer: [contortatall](https://spatial.biodiversitydata.se/ws/layers/view/more/contortatall)  
 Source: https://www.dataportal.se/datasets/778_28e8e3fcd0d2b17b845306d90f9d656f  
 Updated: 2025-09-29
 ```
+docker run --rm -v /home:/home ghcr.io/osgeo/gdal:ubuntu-small-latest ogr2ogr -t_srs EPSG:4326 -lco ENCODING=ISO8859-1 $PWD/contortatall.shp $PWD/sksContortatallgrans.gpkg ContortatallgransYta
+zip contortatall.zip contortatall.*
 ```
 
 Layer: [nyckelbiotoper](https://spatial.biodiversitydata.se/ws/layers/view/more/nyckelbiotoper)  
 Source: https://www.dataportal.se/datasets/778_963be1092abca9b89b4f3d8dd272f516  
 Updated: 2025-09-29
 ```
+docker run --rm -v /home:/home ghcr.io/osgeo/gdal:ubuntu-small-latest ogr2ogr -t_srs EPSG:4326 -lco ENCODING=ISO8859-1 $PWD/nyckelbiotoper.shp $PWD/sksNyckelbiotoper.gpkg NyckelbiotopYta
+zip nyckelbiotoper.zip nyckelbiotoper.*
 ```
