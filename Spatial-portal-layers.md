@@ -194,6 +194,15 @@ zip bathymetry-baltic.zip bathymetry-baltic.*
 (You may, for some reason, need to run `gdal_translate` twice to create the *.prj file)
 
 ## Skogsstyrelsen
+Source: https://www.skogsstyrelsen.se/e-tjanster-och-kartor/karttjanster/geodatatjanster/ladda-ner-geodata/
+
+Layer: [contortatall](https://spatial.biodiversitydata.se/ws/layers/view/more/contortatall)  
+Source: https://www.dataportal.se/datasets/778_28e8e3fcd0d2b17b845306d90f9d656f  
+Updated: 2025-09-29
+```
+docker run --rm -v /home:/home ghcr.io/osgeo/gdal:ubuntu-small-latest ogr2ogr -t_srs EPSG:4326 -lco ENCODING=ISO8859-1 $PWD/contortatall.shp $PWD/sksContortatallgrans.gpkg ContortatallgransYta
+zip contortatall.zip contortatall.*
+```
 
 Layer: [skssumpskogar](https://spatial.biodiversitydata.se/ws/layers/view/more/skssumpskogar)  
 Source: https://www.dataportal.se/datasets/778_a85cfc0919bb0c420a0d1c8083a44b49  
@@ -203,12 +212,11 @@ docker run --rm -v /home:/home ghcr.io/osgeo/gdal:ubuntu-small-latest ogr2ogr -t
 zip skssumpskogar.zip skssumpskogar.*
 ```
 
-Layer: [contortatall](https://spatial.biodiversitydata.se/ws/layers/view/more/contortatall)  
-Source: https://www.dataportal.se/datasets/778_28e8e3fcd0d2b17b845306d90f9d656f  
+Layer: [nyckelbiotoper_storskogsbruket](https://spatial.biodiversitydata.se/ws/layers/view/more/nyckelbiotoper_storskogsbruket)  
 Updated: 2025-09-29
 ```
-docker run --rm -v /home:/home ghcr.io/osgeo/gdal:ubuntu-small-latest ogr2ogr -t_srs EPSG:4326 -lco ENCODING=ISO8859-1 $PWD/contortatall.shp $PWD/sksContortatallgrans.gpkg ContortatallgransYta
-zip contortatall.zip contortatall.*
+docker run --rm -v /home:/home ghcr.io/osgeo/gdal:ubuntu-small-latest ogr2ogr -t_srs EPSG:4326 -lco ENCODING=ISO8859-1 $PWD/nyckelbiotoper_storskogsbruket.shp $PWD/sksStorskogsbrNyckelb.gpkg StorskogsbuketsNyckelbiotop
+zip nyckelbiotoper_storskogsbruket.zip nyckelbiotoper_storskogsbruket.*
 ```
 
 Layer: [nyckelbiotoper](https://spatial.biodiversitydata.se/ws/layers/view/more/nyckelbiotoper)  
