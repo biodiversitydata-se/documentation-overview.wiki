@@ -233,16 +233,22 @@ Layer: [sjoar](https://spatial.biodiversitydata.se/ws/layers/view/more/sjoar)
 Source: https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/GetMetaDataById?id=fb666475-62fe-4c7f-9b51-27f446d7d8c5  
 Updated: 2025-09-29
 ```
+docker run --rm -v /home:/home ghcr.io/osgeo/gdal:ubuntu-small-latest ogr2ogr -t_srs EPSG:4326 -lco ENCODING=ISO8859-1 $PWD/sjoar.shp $PWD/vm.VISS_LW_MKN_C3.shp
+zip sjoar.zip sjoar.*
 ```
 
 Layer: [kustvatten](https://spatial.biodiversitydata.se/ws/layers/view/more/kustvatten)  
 Source: https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/GetMetaDataById?id=2214bf59-649b-4008-bad0-2d6cfda261cc  
 Updated: 2025-09-29
 ```
+docker run --rm -v /home:/home ghcr.io/osgeo/gdal:ubuntu-small-latest ogr2ogr -t_srs EPSG:4326 -lco ENCODING=ISO8859-1 $PWD/kustvatten.shp $PWD/vm.VISS_CW_MKN_C3.shp
+zip kustvatten.zip kustvatten.*
 ```
 
 Layer: [grundvatten](https://spatial.biodiversitydata.se/ws/layers/view/more/grundvatten)  
 Source: https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/GetMetaDataById?id=710be4b8-d3ba-4224-942c-fc088bfac2f5  
 Updated: 2025-09-29
 ```
+docker run --rm -v /home:/home ghcr.io/osgeo/gdal:ubuntu-small-latest ogr2ogr -t_srs EPSG:4326 -lco ENCODING=ISO8859-1 $PWD/grundvatten.shp $PWD/vm.VISS_GW_MKN_C3.shp
+zip grundvatten.zip grundvatten.*
 ```
