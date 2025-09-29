@@ -192,3 +192,23 @@ docker run --rm -v /home:/home ghcr.io/osgeo/gdal:ubuntu-small-latest gdal_trans
 zip bathymetry-baltic.zip bathymetry-baltic.*
 ```
 (You may, for some reason, need to run `gdal_translate` twice to create the *.prj file)
+
+## Skogsstyrelsen
+
+Layer: [skssumpskogar](https://spatial.biodiversitydata.se/ws/layers/view/more/skssumpskogar)  
+Source: https://www.dataportal.se/datasets/778_a85cfc0919bb0c420a0d1c8083a44b49  
+Updated: 2025-09-29
+```
+```
+
+Layer: [contortatall](https://spatial.biodiversitydata.se/ws/layers/view/more/contortatall)  
+Source: https://www.dataportal.se/datasets/778_28e8e3fcd0d2b17b845306d90f9d656f  
+Updated: 2025-09-29
+```
+```
+
+Layer: [nyckelbiotoper](https://spatial.biodiversitydata.se/ws/layers/view/more/nyckelbiotoper)  
+Source: https://www.dataportal.se/datasets/778_963be1092abca9b89b4f3d8dd272f516  
+Updated: 2025-09-29
+```
+```
