@@ -226,3 +226,23 @@ Updated: 2025-09-29
 docker run --rm -v /home:/home ghcr.io/osgeo/gdal:ubuntu-small-latest ogr2ogr -t_srs EPSG:4326 -lco ENCODING=ISO8859-1 $PWD/nyckelbiotoper.shp $PWD/sksNyckelbiotoper.gpkg NyckelbiotopYta
 zip nyckelbiotoper.zip nyckelbiotoper.*
 ```
+
+## Länsstyrelserna (VISS)
+
+Layer: [sjoar](https://spatial.biodiversitydata.se/ws/layers/view/more/sjoar)  
+Source: https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/GetMetaDataById?id=fb666475-62fe-4c7f-9b51-27f446d7d8c5  
+Updated: 2025-09-29
+```
+```
+
+Layer: [kustvatten](https://spatial.biodiversitydata.se/ws/layers/view/more/kustvatten)  
+Source: https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/GetMetaDataById?id=2214bf59-649b-4008-bad0-2d6cfda261cc  
+Updated: 2025-09-29
+```
+```
+
+Layer: [grundvatten](https://spatial.biodiversitydata.se/ws/layers/view/more/grundvatten)  
+Source: https://ext-geodatakatalog.lansstyrelsen.se/GeodataKatalogen/srv/api/records/GetMetaDataById?id=710be4b8-d3ba-4224-942c-fc088bfac2f5  
+Updated: 2025-09-29
+```
+```
