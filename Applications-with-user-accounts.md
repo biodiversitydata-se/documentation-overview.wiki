@@ -1,7 +1,7 @@
 ## Public
 * [SBDI](https://auth.biodiversitydata.se/userdetails/admin) - self registration
   - Remove users that have not activated their account
-  - Lock users that have activated but never logged in
+  - ~~Lock users that have activated but never logged in~~
 * ~~[Mirroreum](https://mirroreum.biodiversitydata.se) - request account from support~~
 
 ## SBDI staff
