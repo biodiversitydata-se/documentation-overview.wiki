@@ -8,18 +8,23 @@ Use [Grafana](https://monitoring.biodiversitydata.se) and explore the Loki logs 
 The countries to block can be specified in [blocked-countries.conf](https://github.com/biodiversitydata-se/sbdi-install/blob/main/ansible/roles/proxies/swarm-manager/files/includes/blocked-countries.conf). In worst case it is also possible to do the opposite - block everything except explicitly allowed countries.
 
 ```
-# These countries are denied access
+# Block countries by black listing
 map $geoip2_data_country_code $blocked_country {
     default 0;
-    #CN 1;
+    CN 1;
+    BR 1;
+    VN 1;
+    IN 1;
+    SA 1;
+    RU 1;
 }
 
-# These countries are allowed access
-#map $geoip2_data_country_code $blocked_country {
-#    default 1;
-#    SE 0;
-#    '' 0;
-#}
+# Block countries by white listing
+map $geoip2_data_country_code $blocked_country_whitelist {
+    default 1;
+    SE 0;
+    '' 0;
+}
 ```
 
 The next step is to add a configuration snippet for the routes that should be blocked:
@@ -31,4 +36,14 @@ location / {
     include includes/proxy-headers.conf;
     proxy_pass http://ala-bie-hub:8080;
 }
+```
+
+To deploy the config, run:
+```
+ansible-playbook -i inventories/prod proxies.yml -t config --ask-become-pass 
+```
+
+...followed by (to reload nginx):
+```
+ansible -i inventories/prod swarm_managers -m shell -a "docker ps -q --filter name=proxy_proxy | xargs -I {} docker exec {} nginx -s reload"
 ```
