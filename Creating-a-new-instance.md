@@ -1,4 +1,4 @@
-- Create the server using [Terraform](https://github.com/biodiversitydata-se/sbdi-install/blob/main/terraform)
+- Create the server using [Terraform](https://github.com/biodiversitydata-se/sbdi-install/blob/main/terraform). You need to run `terraform apply` twice for the security groups to be correct.
 
 - Add the server to `[servers]` in the ansible inventory
 
