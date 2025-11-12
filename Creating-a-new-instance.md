@@ -24,6 +24,12 @@
   ssh -A -J live-gateways-1 live-X-1
   ```
 
+- Update your `~/.ssh/config` so the server is reachable using only `ssh live-X-1`. Something like this:
+  ```
+  Host live-X-1
+      ProxyJump live-gateways-1
+  ```
+
 - Remove the authorized key that is added by openstack for the ubuntu user account
   ```
   ansible-playbook -i inventories/prod remove-nova-keys.yml --limit "live-X-1"
