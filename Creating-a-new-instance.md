@@ -29,6 +29,14 @@
   ansible-playbook -i inventories/prod remove-nova-keys.yml --limit "live-X-1"
   ```
 
+- Update and reboot server
+  ```
+  sudo apt update
+  sudo apt upgrade
+  sudo apt autoremove
+  sudo reboot
+  ```
+
 - [Optional] Add the new server to `[backup-targets]` in the ansible inventory and run:
   ```
   ansible-playbook -i inventories/prod add_backup_key.yml --limit "live-X-1"
