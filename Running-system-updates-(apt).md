@@ -41,6 +41,7 @@ Proceed with:
 
 ## live-nfsserver-1
 All swarm services that use the NFS on live-nfsserver-1 should be stopped when the server is rebooted. There are scripts in _/data/apps/maintenance_ on the swarm managers for stopping and starting these services.
+- (Optional) Pause alerts in Grafana
 - `sudo apt update`
 - [on swarm manager]:
     1. `./stop-services.sh`
@@ -49,6 +50,11 @@ All swarm services that use the NFS on live-nfsserver-1 should be stopped when t
 - `sudo apt autoremove`
 - `sudo reboot`
 - [on swarm manager]:
+    1. Verify that the mounts are working
+       ```
+       cat /data_nfs/docker-volumes/data_matomo/index.php
+       ls -l /data_nfs_large/docker-volumes/data_image-service/0/0/0/9/c63fbbc6-9801-4558-9684-747174349000
+       ```
     1. `./start-dbs.sh`
     1. `./start-services-1.sh`
     1. `./start-services-2.sh`
