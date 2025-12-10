@@ -16,9 +16,7 @@ https://github.com/biodiversitydata-se/web/pkgs/container/web/versions
 https://auth.biodiversitydata.se/userdetails/admin/user/list?sort=id&max=20&order=desc
 
 ### Check WordPress
-- https://biodiversitydata.se/wp-login.php
-- https://docs.biodiversitydata.se/wp-login.php
-- https://tools.biodiversitydata.se/wp-login.php
+https://docs.biodiversitydata.se/wp-login.php
 
 ### Google Search Console
 https://search.google.com/search-console
