@@ -24,9 +24,9 @@ curl -X POST "http://live-solrcloud-1:8973/solr/admin/collections?action=ADDREPL
 
 Delete replica (when ingesting large datasets or if index gets corrupted):
 ```
-curl -X POST "http://live-solrcloud-1:8973/solr/admin/collections?action=DELETEREPLICA&collection=biocache&shard=shard1&replica=core_node58"
-curl -X POST "http://live-solrcloud-1:8973/solr/admin/collections?action=DELETEREPLICA&collection=biocache&shard=shard2&replica=core_node60"
-curl -X POST "http://live-solrcloud-1:8973/solr/admin/collections?action=DELETEREPLICA&collection=biocache&shard=shard3&replica=core_node68"
+curl -X POST "http://live-solrcloud-1:8973/solr/admin/collections?action=DELETEREPLICA&collection=biocache&shard=shard1&replica=core_node70"
+curl -X POST "http://live-solrcloud-1:8973/solr/admin/collections?action=DELETEREPLICA&collection=biocache&shard=shard2&replica=core_node72"
+curl -X POST "http://live-solrcloud-1:8973/solr/admin/collections?action=DELETEREPLICA&collection=biocache&shard=shard3&replica=core_node74"
 ```
 
 Set preferred leader:
