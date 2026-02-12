@@ -1,4 +1,10 @@
 ## Static (base-branding)
+### Decommission date
+TBD
+### Code
+https://github.com/biodiversitydata-se/base-branding/tree/static
+### Replaced by
+[Updated version of app](https://github.com/biodiversitydata-se/base-branding) deployed at https://bioatlas.biodiversitydata.se
 
 ## Pybossa
 ### Decommission date
