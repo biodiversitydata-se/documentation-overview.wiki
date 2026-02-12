@@ -1,8 +1,25 @@
 ## Static (base-branding)
 
 ## Pybossa
+### Decommission date
+February 2026
+### Code
+https://github.com/bioatlas/pybossa-default-theme
+### Data archive
+nrm-sbdibackup:/backup/archive/pybossa
 
 ## Wordpress (main web & tools)
+### Decommission date
+December 2025
+### Replaced by
+[Jekyll-based static web application](https://github.com/biodiversitydata-se/web)
+### Data archive
+nrm-sbdibackup:/backup/archive/wordpress_main  
+nrm-sbdibackup:/backup/archive/wordpress_tools
+### sbdi-install removal commits
+https://github.com/biodiversitydata-se/sbdi-install/commit/7b25c202ea4b7f618165277b517083021ad40d93  
+https://github.com/biodiversitydata-se/sbdi-install/commit/5f469188257cd3320de77a669d6627542c0f2721  
+https://github.com/biodiversitydata-se/sbdi-install/commit/d419d7a1177e9a11a45a77b95ef5f1b013f6b68b
 
 ## SDS webapp
 ### Decommission date
