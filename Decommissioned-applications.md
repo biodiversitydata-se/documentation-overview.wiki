@@ -23,7 +23,7 @@ May 2025
 https://github.com/biodiversitydata-se/mirroreum
 ### Data archive
 nrm-sbdibackup:/backup/archive/mirroreum
-## sbdi-install removal commits
+### sbdi-install removal commits
 https://github.com/biodiversitydata-se/sbdi-install/commit/20fbd252b1fa3e4d4c6ebdd7977c2e3de2e705c0  
 https://github.com/biodiversitydata-se/sbdi-install/commit/85cf5c579b46e2afaf1f026da223e07fca09c101  
 https://github.com/biodiversitydata-se/sbdi-install/commit/7bdbc73e10af7ad11a3fcfec96607daa85ea79c0  
