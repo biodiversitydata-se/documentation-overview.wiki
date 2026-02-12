@@ -30,4 +30,11 @@ https://github.com/biodiversitydata-se/sbdi-install/commit/7bdbc73e10af7ad11a3fc
 https://github.com/biodiversitydata-se/sbdi-install/commit/d26cc0c83c0123452aed5779bfd287600e38cbe0  
 https://github.com/biodiversitydata-se/sbdi-install/commit/83a2f95544619a0ad35b4a3f2c8c4b3094b01998
 
-## API
+## Webapi
+### Decommission date
+November 2023
+### Code
+https://github.com/bioatlas/webapi
+### Data archive
+nrm-sbdibackup:/backup/archive/api
+
