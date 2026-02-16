@@ -6,6 +6,7 @@ These steps can be followed to re-create (or create from scratch) the Docker swa
 ## Tear-down
 * Run `docker stack rm [stack]` on all stacks (in this suggested order)
   - analytics
+  - dataset-ingestor
   - regions
   - dashboard
   - collectory
@@ -28,7 +29,6 @@ These steps can be followed to re-create (or create from scratch) the Docker swa
   - api-docs
   - web
   - wordpress
-  - static
   - bioatlas
   - matomo
   - proxy
@@ -71,7 +71,6 @@ These steps can be followed to re-create (or create from scratch) the Docker swa
   - api-docs
   - web
   - wordpress
-  - static
   - bioatlas
   - matomo
   - solrcloud
