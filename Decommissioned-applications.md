@@ -1,10 +1,11 @@
 ## Static (base-branding)
 ### Decommission date
-TBD
+February 2026
 ### Code
 https://github.com/biodiversitydata-se/base-branding/tree/static
 ### Replaced by
 [Updated version of app](https://github.com/biodiversitydata-se/base-branding) deployed at https://bioatlas.biodiversitydata.se
+### sbdi-install removal commits
 
 ## Pybossa
 ### Decommission date
