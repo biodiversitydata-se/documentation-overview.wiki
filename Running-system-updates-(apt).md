@@ -40,7 +40,7 @@ Proceed with:
 - You may need to rebalance the collection leaders with this command: `curl -X POST "http://live-solrcloud-1:8973/solr/admin/collections?action=REBALANCELEADERS&collection=biocache"` 
 
 ## live-nfsserver-1
-All swarm services that use the NFS on live-nfsserver-1 should be stopped when the server is rebooted. There are scripts in _/data/apps/maintenance_ on the swarm managers for stopping and starting these services.
+All swarm services that use the NFS on live-nfsserver-1 should be stopped when the server is rebooted. There are scripts in _/data/apps/utils/maintenance_ on the swarm managers for stopping and starting these services.
 - (Optional) Pause alerts in Grafana
 - `sudo apt update`
 - [on swarm manager]:
