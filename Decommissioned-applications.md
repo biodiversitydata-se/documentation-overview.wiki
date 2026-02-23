@@ -14,6 +14,9 @@ February 2026
 https://github.com/bioatlas/pybossa-default-theme
 ### Data archive
 nrm-sbdibackup:/backup/archive/pybossa
+### sbdi-install removal commits
+https://github.com/biodiversitydata-se/sbdi-install/commit/ea63a8f9e485a11a580644a973f954c4921d4788  
+https://github.com/biodiversitydata-se/sbdi-install/commit/24c95e5b3ac40ace0d39be2850e4c587b6fbd063
 
 ## Wordpress (main web & tools)
 ### Decommission date
