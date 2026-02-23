@@ -6,6 +6,8 @@ https://github.com/biodiversitydata-se/base-branding/tree/static
 ### Replaced by
 [Updated version of app](https://github.com/biodiversitydata-se/base-branding) deployed at https://bioatlas.biodiversitydata.se
 ### sbdi-install removal commits
+https://github.com/biodiversitydata-se/sbdi-install/commit/72a17371919226b62fcebcbddea10866cc2cc88d  
+https://github.com/biodiversitydata-se/sbdi-install/commit/df2645cf72f81bc4b14d4f441dbadf548c4beb7e
 
 ## Pybossa
 ### Decommission date
