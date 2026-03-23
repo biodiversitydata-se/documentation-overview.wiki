@@ -53,7 +53,7 @@ All swarm services that use the NFS on live-nfsserver-1 should be stopped when t
     1. Verify that the mounts are working
        ```
        cat /data_nfs/docker-volumes/data_matomo/index.php
-       ls -l /data_nfs_large/docker-volumes/data_image-service/0/0/0/9/c63fbbc6-9801-4558-9684-747174349000
+       sudo ls -l /data_nfs_slow/docker-volumes/data_image-service/0/0/0/1/16c90341-b560-47dc-a0bd-b43842ab1000
        ```
     1. `./start-dbs.sh`
     1. `./start-services-1.sh`
