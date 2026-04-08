@@ -76,7 +76,7 @@ These steps can be followed to re-create (or create from scratch) the Docker swa
   - solrcloud
 * Restore proxy config and reload nginx
   ```
-  sudo mv api.conf web.conf biodiversitydata.conf docs.conf tools.conf static.conf bioatlas.conf matomo.conf sds.conf ..
+  sudo mv api.conf biodiversitydata.conf docs.conf bioatlas.conf matomo.conf sds.conf ..
   docker exec -it proxy_proxy.XXX nginx -s reload
   ```
 * Deploy the following stacks
