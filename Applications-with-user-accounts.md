@@ -10,7 +10,7 @@
 * [GitHub bioatlas](https://github.com/bioatlas)
   - This organization is not used and should not have any members (except known SBDI admins)
 * [Matomo](https://matomo.biodiversitydata.se/)
-* [Pybossa](https://ctzn.biodiversitydata.se)
+* ~~[Pybossa](https://ctzn.biodiversitydata.se)~~
 * Mailserver aliases (`./setup.sh alias list`)
 
 ## SBDI developers/sysadmins
