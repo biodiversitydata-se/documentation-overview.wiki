@@ -30,6 +30,16 @@
       ProxyJump live-gateways-1
   ```
 
+- Ansible privelege escalation may not work on Ubuntu 26 targets. The current work-around is to use passwordless sudo:
+  ```
+  sudo visudo -f /etc/sudoers.d/admins
+  ```
+  Add lines for admin users:
+  ```
+  admin1 ALL=(ALL) NOPASSWD: ALL
+  admin2 ALL=(ALL) NOPASSWD: ALL
+  ```
+
 - Remove the authorized key that is added by openstack for the ubuntu user account
   ```
   ansible-playbook -i inventories/prod remove-nova-keys.yml --limit "live-X-1"
